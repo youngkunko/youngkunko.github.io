@@ -5,7 +5,7 @@ excerpt: "The five open problems from Mikkel Thorup's obituary of Mihai Pătraș
 author_profile: true
 ---
 
-*Last updated: December 2026. This page is kept for educational purposes. Corrections and pointers to new results are very welcome.*
+*Last updated: December 2026. This page is kept for educational and public engagement purposes. Corrections and pointers to new results are very welcome.*
 
 Who was Mihai Pătrașcu?
 ------
