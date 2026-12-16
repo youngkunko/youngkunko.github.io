@@ -10,7 +10,7 @@ author_profile: true
 Who was Mihai Pătrașcu?
 ------
 
-[Mihai Pătrașcu](https://people.csail.mit.edu/mip/) (1982–2012) was a computer scientist from Romania who did his PhD at MIT with Erik Demaine and then joined AT&T Labs. In a career of barely a decade he changed how we understand the **limits of data structures**: how fast a computer can answer questions about data it has stored, and how much memory it needs to do so. He proved some of the strongest known *lower bounds* (proofs that no clever algorithm can do better), designed surprisingly efficient data structures, and connected the field to communication complexity and to conjectures such as 3SUM-hardness. He died of a brain tumor on June 5, 2012, at the age of 29.
+[Mihai Pătrașcu](https://people.csail.mit.edu/mip/) (1982–2012) was a computer scientist from Romania who did his PhD at MIT with Erik Demaine and then joined AT&T Labs. In a career of barely a decade he changed how we understand the **limits of data structures**: how fast a computer can answer questions about data it has stored, and how much memory it needs to do so. He proved some of the strongest known *lower bounds* (proofs that no clever algorithm can do better), designed surprisingly efficient data structures, and connected the field to communication complexity. He died of a brain tumor on June 5, 2012, at the age of 29.
 
 Shortly after, his close collaborator Mikkel Thorup wrote an obituary that ends with five open problems that the two of them discussed in Mihai's last weeks:
 
