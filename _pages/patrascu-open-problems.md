@@ -96,7 +96,7 @@ Problem 4: Dynamic 2D range counting {#problem-4}
 
 **Status.** Open in its full form; partial progress.
 
-- Larsen, Weinstein and Yu broke the logarithmic barrier for Boolean problems: $$\tilde{\Omega}(\lg^{1.5} n)$$ for dynamic range counting over $$\mathbb{F}_2$$ (that is, parity), and for 2D rectangle stabbing and other problems ([*Crossing the Logarithmic Barrier*](https://arxiv.org/abs/1703.03575), STOC 2018). This settles the "first super-logarithmic Boolean lower bound" part of the problem. <span class="ai-tag ai-none">AI: none (pre-2022)</span>
+- Larsen, Weinstein and Yu broke the logarithmic barrier for Boolean problems: $$\tilde{\Omega}(\lg^{1.5} n)$$ for dynamic range counting over $$\mathbb{F}_2$$ (that is, parity), and for 2D rectangle stabbing and other problems ([*Crossing the Logarithmic Barrier*](https://arxiv.org/abs/1703.03575), STOC 2018; invited to the SICOMP special issue, SIAM J. Comput. 49(5), 2020). This settles the "first super-logarithmic Boolean lower bound" part of the problem. <span class="ai-tag ai-none">AI: none (pre-2022)</span>
 - Recent papers reach $$\Omega\big((\lg n/\lg\lg n)^2\big)$$ for other Boolean dynamic problems (see Problem 2, including their AI tags). *As far as I know, the conjectured $$\tilde{\Omega}(\lg^2 n)$$ bound for 2D range parity itself is still open.*
 
 ---
@@ -108,10 +108,10 @@ Problem 5: Succinct dictionaries {#problem-5}
 
 **Status.** Resolved: yes, dictionaries can do much better.
 
-- Yu gave a static dictionary using $$H + \mathrm{poly}\lg n$$ bits (plus a tiny term) with *expected* constant query time ([*Nearly Optimal Static Las Vegas Succinct Dictionary*](https://arxiv.org/abs/1911.01348), STOC 2020). <span class="ai-tag ai-none">AI: none (pre-2022)</span>
-- Hu, Liang, Yu, Zhang and Zhou achieved $$H + n^{\varepsilon}$$ bits with *worst-case* constant query time ([*Optimal Static Dictionary with Worst-Case Constant Query Time*](https://arxiv.org/abs/2412.10655), 2024). <span class="ai-tag ai-none">AI: none stated</span>
+- Yu gave a static dictionary using $$H + \mathrm{poly}\lg n$$ bits (plus a tiny term) with *expected* constant query time ([*Nearly Optimal Static Las Vegas Succinct Dictionary*](https://arxiv.org/abs/1911.01348), STOC 2020; invited to the SICOMP special issue, SIAM J. Comput. 51(3), 2022). <span class="ai-tag ai-none">AI: none (pre-2022)</span>
+- Hu, Liang, Yu, Zhang and Zhou achieved $$H + n^{\varepsilon}$$ bits with *worst-case* constant query time ([*Optimal Static Dictionary with Worst-Case Constant Query Time*](https://arxiv.org/abs/2412.10655), STOC 2025). <span class="ai-tag ai-none">AI: none stated</span>
 
-Both rely on a small lookup table that depends only on $$u$$ and $$n$$ (and on random bits for hashing). For related problems where Succincter-type trade-offs are optimal, see, for example, Liang and Zhou, [*Optimal Static Fully Indexable Dictionaries*](https://arxiv.org/abs/2504.19350) (ICALP 2025). <span class="ai-tag ai-none">AI: none stated</span>
+Both rely on a small lookup table that depends only on $$u$$ and $$n$$ (and on random bits for hashing).
 
 ---
 
