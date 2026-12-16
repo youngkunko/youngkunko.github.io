@@ -35,7 +35,7 @@ Thorup lists the problems in the order he considered most significant. Below, ea
 </tbody>
 </table>
 
-<span class="ai-note">Green: resolved. Light green: substantial progress. Amber: early progress. Grey: open. *Pending peer review.</span>
+<span class="ai-note">Green: resolved. Yellow: substantial progress. Amber: early progress. Grey: open. *Pending peer review.</span>
 
 ---
 
@@ -131,12 +131,12 @@ Further reading
 .ai-assisted { color: #7a4d00; border-color: #e0b35c; background: #fff6e0; }
 .ai-generated { color: #8a1c1c; border-color: #e08a8a; background: #fdecec; }
 .status-table tr.st-resolved td { background: #eaf6ec; }
-.status-table tr.st-close td { background: #f3f8e3; }
-.status-table tr.st-early td { background: #fff3e0; }
+.status-table tr.st-close td { background: #fffbd9; }
+.status-table tr.st-early td { background: #ffebd1; }
 .status-table tr.st-open td { background: #f5f5f5; }
 .st-badge { display: inline-block; font-weight: 600; font-size: 0.85em; padding: 0.05em 0.5em; border-radius: 0.6em; border: 1px solid; margin-right: 0.3em; white-space: nowrap; }
 .st-resolved .st-badge { color: #1e6b2e; border-color: #8cc79a; background: #fff; }
-.st-close .st-badge { color: #4d6a0f; border-color: #b5cf6e; background: #fff; }
-.st-early .st-badge { color: #8a4a00; border-color: #e7a95a; background: #fff; }
+.st-close .st-badge { color: #6b5a00; border-color: #e0c84a; background: #fff; }
+.st-early .st-badge { color: #8a4300; border-color: #e39a4a; background: #fff; }
 .st-open .st-badge { color: #555; border-color: #bbb; background: #fff; }
 </style>
