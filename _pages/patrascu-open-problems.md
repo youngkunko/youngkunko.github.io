@@ -81,7 +81,7 @@ Problem 3: Set intersection {#problem-3}
 
 > **Conjecture 1** (paraphrased). For large enough constants $$a, b$$, consider such instances with set size $$s = \lg^a n$$. Any data structure with constant query time, space $$O\big(n^2/(u \lg^b n)\big)$$, and no false negatives must, on some instance, answer "yes" wrongly on a constant fraction of all $$\binom{n}{2}$$ queries.
 
-**Why it matters.** Pătrașcu, Roditty and Thorup used this conjecture to show hardness for *distance oracles* in sparse graphs (compact structures that answer approximate distance queries) [FOCS 2012]. Set intersection and set disjointness have since become a standard source of conditional space–time lower bounds.
+**Why it matters.** Pătrașcu, Roditty and Thorup used this conjecture to show hardness for *distance oracles* in sparse graphs (compact structures that answer approximate distance queries) [FOCS 2012]. Set intersection and set disjointness have since become a standard source of conditional space–time lower bounds. Proving Conjecture 1 unconditionally would also break the so-called *logarithmic barrier* for static data structures: no known technique proves a static cell-probe lower bound larger than roughly $$\lg m/\lg(S/n)$$, where $$m$$ is the number of possible queries and $$S$$ the space.
 
 **Status.** Open, as far as I know. Related conjectures about the hardness of set disjointness have been used in a broad line of work on conditional space–time trade-offs, for example [Goldstein, Kopelowitz, Lewenstein, Porat, WADS 2017](https://arxiv.org/abs/1706.05847). *I am not aware of a proof or refutation of Conjecture 1 itself; please let me know if there is one.*
 
