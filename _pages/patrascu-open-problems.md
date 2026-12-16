@@ -10,13 +10,13 @@ author_profile: true
 Who was Mihai Pătrașcu?
 ------
 
-[Mihai Pătrașcu](https://people.csail.mit.edu/mip/) (1982–2012) was a computer scientist from Romania who did his PhD at MIT with Erik Demaine and then joined AT&T Labs. In a career of barely a decade he changed how we understand the limits of **data structures**: how fast a computer can answer questions about data it has stored, and how much memory it needs to do so. He proved some of the strongest known *lower bounds* (proofs that no clever algorithm can do better), designed surprisingly efficient data structures, and connected the field to communication complexity and to conjectures such as 3SUM-hardness. He died of a brain tumor on June 5, 2012, at the age of 29.
+[Mihai Pătrașcu](https://people.csail.mit.edu/mip/) (1982–2012) studied the limits of **data structures**: how fast a computer can answer questions about stored data, and with how little memory. He proved many of the strongest known *lower bounds* (proofs that no algorithm can do better). He died on June 5, 2012, at 29.
 
-Shortly after, his close collaborator Mikkel Thorup wrote an obituary that ends with five open problems that the two of them discussed in Mihai's last weeks:
+His collaborator Mikkel Thorup wrote an obituary ending with five open problems the two discussed in Mihai's last weeks:
 
 > Mikkel Thorup. *Mihai Pătrașcu: Obituary and Open Problems.* [SIGACT News 44(1), 2013](https://dl.acm.org/doi/10.1145/2447712.2447737); also in the [Bulletin of the EATCS](http://bulletin.eatcs.org/index.php/beatcs/article/view/22).
 
-Thorup lists the problems in the order he considered most significant. Below, each problem is restated in plain terms (please read the original for the precise wording), followed by what has happened since.
+The problems are listed in Thorup's order of significance and restated in plain terms below; see the original for the precise wording.
 
 **A few terms.** A *dictionary* stores a set of keys and answers "is $$x$$ in the set?". A *dynamic* data structure supports updates (insertions, deletions) as well as queries. Lower bounds are usually proved in the *cell-probe model*, where we count only how many memory cells a data structure reads or writes, and computation is free. This makes the lower bounds very robust: they hold for any algorithm on a real computer. $$\lg$$ denotes $$\log_2$$, and $$\tilde{\Omega}$$ hides $$\lg\lg n$$ factors.
 
