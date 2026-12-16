@@ -62,8 +62,8 @@ The *multiphase conjecture* says that for some constants $$\gamma > 1$$ and $$\d
 
 - Brody and Larsen proved polynomial lower bounds for *non-adaptive* data structures ([*Adapt or Die*](https://arxiv.org/abs/1208.2846), Theory of Computing 2015). <span class="ai-tag ai-none">AI: none (pre-2022)</span>
 - Ko and Weinstein proved a $$\tilde{\Omega}(\sqrt{n})$$ lower bound for data structures with general adaptive updates and queries of bounded ("layered") adaptivity ([*An Adaptive Step Toward the Multiphase Conjecture*](https://arxiv.org/abs/1910.13543), FOCS 2020). <span class="ai-tag ai-none">AI: none (pre-2022)</span>
-- In the polylogarithmic regime, recent preprints prove $$\Omega\big((\lg n/\lg\lg n)^2\big)$$ lower bounds for multiphase problems with Boolean answers. These match the strongest known dynamic lower bounds but are still far from polynomial.
-  - Inner product over $$\mathbb{F}_2$$: Ko, [arXiv:2603.25914](https://arxiv.org/abs/2603.25914) (2026). <span class="ai-tag ai-none">AI: none stated</span>
+- In the polylogarithmic regime, recent papers prove $$\Omega\big((\lg n/\lg\lg n)^2\big)$$ lower bounds for multiphase problems with Boolean answers. These match the strongest known dynamic lower bounds but are still far from polynomial.
+  - Inner product over $$\mathbb{F}_2$$: Ko, [*An Ω((log n/log log n)²) Cell-Probe Lower Bound for Dynamic Boolean Data Structures*](https://arxiv.org/abs/2603.25914), FOCS 2026. <span class="ai-tag ai-none">AI: none stated</span>
   - Insert-only disjointness, which via Pătrașcu's reductions gives bounds for directed reachability under edge insertions: Ko, [arXiv:2610.10904](https://arxiv.org/abs/2610.10904) (2026). <span class="ai-tag ai-assisted">AI: AI-assisted</span> <span class="ai-note">Per the paper's AI-methodology section, Claude Opus 5.5 assisted with the proof of the main corruption bound (Theorem 4.1), ChatGPT (GPT-6.0 Astra) helped find the applications beyond Pătrașcu's original ones, and AI tools assisted with write-ups and checks.</span>
   - An *amortized* version of the bound for insert-only disjointness, with consequences for incremental reachability, incremental subgraph connectivity and dynamic triangle detection: Ko, [arXiv:2611.11508](https://arxiv.org/abs/2611.11508) (2026). <span class="ai-tag ai-generated">AI: fully AI-generated</span> <span class="ai-note">Per the paper, ChatGPT (6.0 Astra) developed the results and proofs, and the bounded-error proofs were checked by independent AI audits. The author takes responsibility for the results and the exposition.</span>
 
@@ -92,7 +92,7 @@ Problem 4: Dynamic 2D range counting {#problem-4}
 **Status.** Open in its full form; partial progress.
 
 - Larsen, Weinstein and Yu broke the logarithmic barrier for Boolean problems: $$\tilde{\Omega}(\lg^{1.5} n)$$ for dynamic range counting over $$\mathbb{F}_2$$ (that is, parity), and for 2D rectangle stabbing and other problems ([*Crossing the Logarithmic Barrier*](https://arxiv.org/abs/1703.03575), STOC 2018). This settles the "first super-logarithmic Boolean lower bound" part of the problem. <span class="ai-tag ai-none">AI: none (pre-2022)</span>
-- Recent preprints reach $$\Omega\big((\lg n/\lg\lg n)^2\big)$$ for other Boolean dynamic problems (see Problem 2, including their AI tags). *As far as I know, the conjectured $$\tilde{\Omega}(\lg^2 n)$$ bound for 2D range parity itself is still open.*
+- Recent papers reach $$\Omega\big((\lg n/\lg\lg n)^2\big)$$ for other Boolean dynamic problems (see Problem 2, including their AI tags). *As far as I know, the conjectured $$\tilde{\Omega}(\lg^2 n)$$ bound for 2D range parity itself is still open.*
 
 ---
 
