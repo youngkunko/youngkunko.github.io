@@ -119,7 +119,7 @@ Further reading
 ------
 
 - [Mihai Pătrașcu's homepage](https://people.csail.mit.edu/mip/) (kept by MIT), with his papers.
-- His blog, *WebDiarios de Motocicleta*, an opinionated and funny window into research.
+- His blog, [*WebDiarios de Motocicleta*](https://infoweekly.blogspot.com/), an opinionated and funny window into research.
 - Remembrances on [Computational Complexity](https://blog.computationalcomplexity.org/2012/06/mihai-patrascu-1982-2012.html), [Gödel's Lost Letter](https://rjlipton.com/2012/06/08/mihai-patrascu-1982-2012/), [Windows on Theory](https://windowsontheory.org/2012/06/14/the-art-of-reductions/), and [Shtetl-Optimized](https://scottaaronson.blog/?p=1059).
 
 *Disclosure: several of the recent results on Problem 2 are my own work. Their AI tags follow the AI-methodology sections of the papers.*
