@@ -20,7 +20,7 @@ Thorup lists the problems in the order he considered most significant. Below, ea
 
 **A few terms.** A *dictionary* stores a set of keys and answers "is $$x$$ in the set?". A *dynamic* data structure supports updates (insertions, deletions) as well as queries. Lower bounds are usually proved in the *cell-probe model*, where we count only how many memory cells a data structure reads or writes, and computation is free. This makes the lower bounds very robust: they hold for any algorithm on a real computer. $$\lg$$ denotes $$\log_2$$, and $$\tilde{\Omega}$$ hides $$\lg\lg n$$ factors.
 
-**AI contributions.** Each post-2013 result below carries a tag saying what its own paper discloses about AI use: <span class="ai-tag ai-none">AI: none stated</span>, <span class="ai-tag ai-assisted">AI: AI-assisted</span>, <span class="ai-tag ai-generated">AI: AI-generated</span>. Results before 2022 predate AI research assistants and are tagged as none. A tag of none stated means the paper (checked December 2026) has no AI statement. It does not mean the authors confirmed that no AI was used.
+**AI contributions.** Each recent result below carries a tag saying what its own paper discloses about AI use: <span class="ai-tag ai-none">AI: none stated</span>, <span class="ai-tag ai-assisted">AI: AI-assisted</span>, <span class="ai-tag ai-generated">AI: AI-generated</span>. Results from before 2022 predate AI research assistants and carry no tag. A tag of none stated means the paper (checked December 2026) has no AI statement. It does not mean the authors confirmed that no AI was used.
 
 **Status at a glance**
 
@@ -65,8 +65,8 @@ The *multiphase conjecture* says that for some constants $$\gamma > 1$$ and $$\d
 
 **Status.** Open. Partial progress includes:
 
-- Brody and Larsen proved polynomial lower bounds for *non-adaptive* data structures ([*Adapt or Die*](https://arxiv.org/abs/1208.2846), Theory of Computing 2015). <span class="ai-tag ai-none">AI: none (pre-2022)</span>
-- Ko and Weinstein proved a $$\tilde{\Omega}(\sqrt{n})$$ lower bound for data structures with general adaptive updates and queries of bounded ("layered") adaptivity ([*An Adaptive Step Toward the Multiphase Conjecture*](https://arxiv.org/abs/1910.13543), FOCS 2020). <span class="ai-tag ai-none">AI: none (pre-2022)</span>
+- Brody and Larsen proved polynomial lower bounds for *non-adaptive* data structures ([*Adapt or Die*](https://arxiv.org/abs/1208.2846), Theory of Computing 2015).
+- Ko and Weinstein proved a $$\tilde{\Omega}(\sqrt{n})$$ lower bound for data structures with general adaptive updates and queries of bounded ("layered") adaptivity ([*An Adaptive Step Toward the Multiphase Conjecture*](https://arxiv.org/abs/1910.13543), FOCS 2020).
 - In the polylogarithmic regime, recent papers prove $$\Omega\big((\lg n/\lg\lg n)^2\big)$$ lower bounds for multiphase problems with Boolean answers. These match the strongest known dynamic lower bounds but are still far from polynomial.
   - Inner product over $$\mathbb{F}_2$$: Ko, [*An Ω((log n/log log n)²) Cell-Probe Lower Bound for Dynamic Boolean Data Structures*](https://arxiv.org/abs/2603.25914), FOCS 2026. <span class="ai-tag ai-none">AI: none stated</span>
   - Insert-only disjointness, which via Pătrașcu's reductions gives bounds for directed reachability under edge insertions: Ko, [arXiv:2610.10904](https://arxiv.org/abs/2610.10904) (2026). <span class="ai-tag ai-assisted">AI: AI-assisted</span> <span class="ai-note">Per the paper's AI-methodology section, Claude Opus 5.5 assisted with the proof of the main corruption bound (Theorem 4.1), ChatGPT (GPT-6.0 Astra) helped find the applications beyond Pătrașcu's original ones, and AI tools assisted with write-ups and checks.</span>
@@ -83,7 +83,7 @@ Problem 3: Set intersection {#problem-3}
 
 **Why it matters.** Pătrașcu, Roditty and Thorup used this conjecture to show hardness for *distance oracles* in sparse graphs (compact structures that answer approximate distance queries) [FOCS 2012]. Set intersection and set disjointness have since become a standard source of conditional space–time lower bounds.
 
-**Status.** Open, as far as I know. Related conjectures about the hardness of set disjointness have been used in a broad line of work on conditional space–time trade-offs, for example [Goldstein, Kopelowitz, Lewenstein, Porat, WADS 2017](https://arxiv.org/abs/1706.05847). <span class="ai-tag ai-none">AI: none (pre-2022)</span> *I am not aware of a proof or refutation of Conjecture 1 itself; please let me know if there is one.*
+**Status.** Open, as far as I know. Related conjectures about the hardness of set disjointness have been used in a broad line of work on conditional space–time trade-offs, for example [Goldstein, Kopelowitz, Lewenstein, Porat, WADS 2017](https://arxiv.org/abs/1706.05847). *I am not aware of a proof or refutation of Conjecture 1 itself; please let me know if there is one.*
 
 ---
 
@@ -96,7 +96,7 @@ Problem 4: Dynamic 2D range counting {#problem-4}
 
 **Status.** Open in its full form; partial progress.
 
-- Larsen, Weinstein and Yu broke the logarithmic barrier for Boolean problems: $$\tilde{\Omega}(\lg^{1.5} n)$$ for dynamic range counting over $$\mathbb{F}_2$$ (that is, parity), and for 2D rectangle stabbing and other problems ([*Crossing the Logarithmic Barrier*](https://arxiv.org/abs/1703.03575), STOC 2018; invited to the SICOMP special issue, SIAM J. Comput. 49(5), 2020). This settles the "first super-logarithmic Boolean lower bound" part of the problem. <span class="ai-tag ai-none">AI: none (pre-2022)</span>
+- Larsen, Weinstein and Yu broke the logarithmic barrier for Boolean problems: $$\tilde{\Omega}(\lg^{1.5} n)$$ for dynamic range counting over $$\mathbb{F}_2$$ (that is, parity), and for 2D rectangle stabbing and other problems ([*Crossing the Logarithmic Barrier*](https://arxiv.org/abs/1703.03575), STOC 2018; invited to the SICOMP special issue, SIAM J. Comput. 49(5), 2020). This settles the "first super-logarithmic Boolean lower bound" part of the problem.
 - Recent papers reach $$\Omega\big((\lg n/\lg\lg n)^2\big)$$ for other Boolean dynamic problems (see Problem 2, including their AI tags). *As far as I know, the conjectured $$\tilde{\Omega}(\lg^2 n)$$ bound for 2D range parity itself is still open.*
 
 ---
@@ -108,7 +108,7 @@ Problem 5: Succinct dictionaries {#problem-5}
 
 **Status.** Resolved: yes, dictionaries can do much better.
 
-- Yu gave a static dictionary using $$H + \mathrm{poly}\lg n$$ bits (plus a tiny term) with *expected* constant query time ([*Nearly Optimal Static Las Vegas Succinct Dictionary*](https://arxiv.org/abs/1911.01348), STOC 2020; invited to the SICOMP special issue, SIAM J. Comput. 51(3), 2022). <span class="ai-tag ai-none">AI: none (pre-2022)</span>
+- Yu gave a static dictionary using $$H + \mathrm{poly}\lg n$$ bits (plus a tiny term) with *expected* constant query time ([*Nearly Optimal Static Las Vegas Succinct Dictionary*](https://arxiv.org/abs/1911.01348), STOC 2020; invited to the SICOMP special issue, SIAM J. Comput. 51(3), 2022).
 - Hu, Liang, Yu, Zhang and Zhou achieved $$H + n^{\varepsilon}$$ bits with *worst-case* constant query time ([*Optimal Static Dictionary with Worst-Case Constant Query Time*](https://arxiv.org/abs/2412.10655), STOC 2025). <span class="ai-tag ai-none">AI: none stated</span>
 
 Both rely on a small lookup table that depends only on $$u$$ and $$n$$ (and on random bits for hashing).
