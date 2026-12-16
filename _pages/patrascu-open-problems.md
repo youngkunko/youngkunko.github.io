@@ -31,7 +31,7 @@ Thorup lists the problems in the order he considered most significant. Below, ea
 <tr class="st-early"><td><a href="#problem-2">2</a></td><td><a href="#problem-2">The multiphase problem</a></td><td><span class="st-badge">↗ Early progress</span> Open; polylogarithmic bounds only</td></tr>
 <tr class="st-open"><td><a href="#problem-3">3</a></td><td><a href="#problem-3">Set intersection</a></td><td><span class="st-badge">○ Open</span> No proof or refutation of the conjecture known</td></tr>
 <tr class="st-close"><td><a href="#problem-4">4</a></td><td><a href="#problem-4">Dynamic 2D range counting</a></td><td><span class="st-badge">↗ Substantial progress</span> Open; first super-logarithmic Boolean bound known</td></tr>
-<tr class="st-resolved"><td><a href="#problem-5">5</a></td><td><a href="#problem-5">Succinct dictionaries</a></td><td><span class="st-badge">✓ Largely resolved</span> The Succincter bound has been beaten</td></tr>
+<tr class="st-resolved"><td><a href="#problem-5">5</a></td><td><a href="#problem-5">Succinct dictionaries</a></td><td><span class="st-badge">✓ Resolved</span> The Succincter bound has been beaten</td></tr>
 </tbody>
 </table>
 
@@ -106,7 +106,7 @@ Problem 5: Succinct dictionaries {#problem-5}
 
 **The question.** Store a set of $$n$$ keys from a universe $$[u]$$ in space close to the information-theoretic minimum $$H = \lg\binom{u}{n}$$, and answer membership queries quickly. Pătrașcu's *Succincter* (FOCS 2008) achieves space $$H + O\big(H/\lg^t H\big)$$ with query time $$O(t)$$ for many problems. For some of them, matching lower bounds were later shown with Viola [SODA 2010], but not for dictionaries. Can dictionaries do better? The hope came from the "trits" problem (storing base-3 digits), where Dodis, Pătrașcu and Thorup achieved $$H + O(1)$$ bits with constant query time [STOC 2010].
 
-**Status.** Largely answered: yes, dictionaries can do much better.
+**Status.** Resolved: yes, dictionaries can do much better.
 
 - Yu gave a static dictionary using $$H + \mathrm{poly}\lg n$$ bits (plus a tiny term) with *expected* constant query time ([*Nearly Optimal Static Las Vegas Succinct Dictionary*](https://arxiv.org/abs/1911.01348), STOC 2020). <span class="ai-tag ai-none">AI: none (pre-2022)</span>
 - Hu, Liang, Yu, Zhang and Zhou achieved $$H + n^{\varepsilon}$$ bits with *worst-case* constant query time ([*Optimal Static Dictionary with Worst-Case Constant Query Time*](https://arxiv.org/abs/2412.10655), 2024). <span class="ai-tag ai-none">AI: none stated</span>
