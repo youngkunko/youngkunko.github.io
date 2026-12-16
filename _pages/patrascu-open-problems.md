@@ -26,15 +26,15 @@ Thorup lists the problems in the order he considered most significant. Below, ea
 
 | # | Problem | Status (Dec 2026) |
 |---|---------|-------------------|
-| 1 | Deterministic dictionaries | Answered negatively in the main setting by a very recent preprint (not yet peer-reviewed) |
-| 2 | The multiphase problem | Open; partial progress |
-| 3 | Set intersection | Open |
-| 4 | Dynamic 2D range counting | Open; partial progress |
-| 5 | Succinct dictionaries | Largely answered (the Succincter bound has been beaten) |
+| [1](#problem-1) | [Deterministic dictionaries](#problem-1) | Answered negatively in the main setting by a very recent preprint (not yet peer-reviewed) |
+| [2](#problem-2) | [The multiphase problem](#problem-2) | Open; partial progress |
+| [3](#problem-3) | [Set intersection](#problem-3) | Open |
+| [4](#problem-4) | [Dynamic 2D range counting](#problem-4) | Open; partial progress |
+| [5](#problem-5) | [Succinct dictionaries](#problem-5) | Largely answered (the Succincter bound has been beaten) |
 
 ---
 
-Problem 1: Deterministic dictionaries
+Problem 1: Deterministic dictionaries {#problem-1}
 ------
 
 **The question.** Is there a *deterministic* dictionary that uses linear space and supports both lookups and updates in worst-case constant time? Thorup expected the answer to be no, but noted that proving it seemed hard.
@@ -45,7 +45,7 @@ Problem 1: Deterministic dictionaries
 
 ---
 
-Problem 2: The multiphase problem
+Problem 2: The multiphase problem {#problem-2}
 ------
 
 **The question.** Prove a *polynomial* lower bound, $$n^{\Omega(1)}$$, for some natural dynamic data structure problem. All proven lower bounds for dynamic problems are polylogarithmic. Pătrașcu proposed a line of attack through his *multiphase problem* [Pătrașcu, STOC 2010]:
@@ -70,7 +70,7 @@ The *multiphase conjecture* says that for some constants $$\gamma > 1$$ and $$\d
 
 ---
 
-Problem 3: Set intersection
+Problem 3: Set intersection {#problem-3}
 ------
 
 **The question.** Preprocess $$n$$ sets $$S_1,\dots,S_n \subseteq [u]$$, each of size about $$s$$ and with each element appearing in about $$ns/u$$ sets. A query asks whether $$S_i$$ and $$S_j$$ intersect. There are two obvious solutions: store the answer to every positive query (for random sets of polylogarithmic size there are about $$n^2/u$$ of them, up to polylog factors), or store just the sets and intersect them at query time. The popular belief is that there is **no smooth trade-off** between these two extremes. Thorup states this as:
@@ -83,7 +83,7 @@ Problem 3: Set intersection
 
 ---
 
-Problem 4: Dynamic 2D range counting
+Problem 4: Dynamic 2D range counting {#problem-4}
 ------
 
 **The question.** Maintain a set of points in the plane under insertions, and answer: how many points lie in a given axis-parallel rectangle? Or, in the decision version, is that number odd or even? Pătrașcu proved that static structures with near-linear space need $$\Omega(\lg n/\lg\lg n)$$ query time [STOC 2007]. He believed the dynamic problem needs $$\tilde{\Omega}(\lg^2 n)$$ time per operation. Even for the parity version, this would have been the **first super-logarithmic lower bound for a dynamic decision problem**.
@@ -97,7 +97,7 @@ Problem 4: Dynamic 2D range counting
 
 ---
 
-Problem 5: Succinct dictionaries
+Problem 5: Succinct dictionaries {#problem-5}
 ------
 
 **The question.** Store a set of $$n$$ keys from a universe $$[u]$$ in space close to the information-theoretic minimum $$H = \lg\binom{u}{n}$$, and answer membership queries quickly. Pătrașcu's *Succincter* (FOCS 2008) achieves space $$H + O\big(H/\lg^t H\big)$$ with query time $$O(t)$$ for many problems. For some of them, matching lower bounds were later shown with Viola [SODA 2010], but not for dictionaries. Can dictionaries do better? The hope came from the "trits" problem (storing base-3 digits), where Dodis, Pătrașcu and Thorup achieved $$H + O(1)$$ bits with constant query time [STOC 2010].
