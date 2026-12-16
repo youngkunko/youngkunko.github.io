@@ -24,13 +24,18 @@ Thorup lists the problems in the order he considered most significant. Below, ea
 
 **Status at a glance**
 
-| # | Problem | Status (Dec 2026) |
-|---|---------|-------------------|
-| [1](#problem-1) | [Deterministic dictionaries](#problem-1) | Answered negatively in the main setting by a very recent preprint (not yet peer-reviewed) |
-| [2](#problem-2) | [The multiphase problem](#problem-2) | Open; partial progress |
-| [3](#problem-3) | [Set intersection](#problem-3) | Open |
-| [4](#problem-4) | [Dynamic 2D range counting](#problem-4) | Open; partial progress |
-| [5](#problem-5) | [Succinct dictionaries](#problem-5) | Largely answered (the Succincter bound has been beaten) |
+<table class="status-table">
+<thead><tr><th>#</th><th>Problem</th><th>Status (Dec 2026)</th></tr></thead>
+<tbody>
+<tr class="st-resolved"><td><a href="#problem-1">1</a></td><td><a href="#problem-1">Deterministic dictionaries</a></td><td><span class="st-badge">✓ Resolved*</span> Answered negatively in the main setting by a very recent preprint (not yet peer-reviewed)</td></tr>
+<tr class="st-partial"><td><a href="#problem-2">2</a></td><td><a href="#problem-2">The multiphase problem</a></td><td><span class="st-badge">↗ Partial progress</span> Open; polylogarithmic bounds only</td></tr>
+<tr class="st-open"><td><a href="#problem-3">3</a></td><td><a href="#problem-3">Set intersection</a></td><td><span class="st-badge">○ Open</span> No proof or refutation of the conjecture known</td></tr>
+<tr class="st-partial"><td><a href="#problem-4">4</a></td><td><a href="#problem-4">Dynamic 2D range counting</a></td><td><span class="st-badge">↗ Partial progress</span> Open; first super-logarithmic Boolean bound known</td></tr>
+<tr class="st-resolved"><td><a href="#problem-5">5</a></td><td><a href="#problem-5">Succinct dictionaries</a></td><td><span class="st-badge">✓ Largely resolved</span> The Succincter bound has been beaten</td></tr>
+</tbody>
+</table>
+
+<span class="ai-note">✓ resolved &nbsp; ↗ partial progress &nbsp; ○ open. *Pending peer review.</span>
 
 ---
 
@@ -125,4 +130,11 @@ Further reading
 .ai-none { color: #555; border-color: #bbb; background: #f5f5f5; }
 .ai-assisted { color: #7a4d00; border-color: #e0b35c; background: #fff6e0; }
 .ai-generated { color: #8a1c1c; border-color: #e08a8a; background: #fdecec; }
+.status-table tr.st-resolved td { background: #eaf6ec; }
+.status-table tr.st-partial td { background: #fff6e0; }
+.status-table tr.st-open td { background: #f5f5f5; }
+.st-badge { display: inline-block; font-weight: 600; font-size: 0.85em; padding: 0.05em 0.5em; border-radius: 0.6em; border: 1px solid; margin-right: 0.3em; white-space: nowrap; }
+.st-resolved .st-badge { color: #1e6b2e; border-color: #8cc79a; background: #fff; }
+.st-partial .st-badge { color: #7a4d00; border-color: #e0b35c; background: #fff; }
+.st-open .st-badge { color: #555; border-color: #bbb; background: #fff; }
 </style>
