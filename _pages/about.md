@@ -16,7 +16,7 @@ Before this, I was a Faculty Fellow at New York University, where I worked with 
 Research Interest
 ------
 
-I work in computational complexity theory, particularly on data structure lower bounds via information-theoretic and communication-complexity techniques. At this stage of my career, and as far as my abilities allow, I see my calling as carrying forward the program begun by [Mihai Pătrașcu](https://people.csail.mit.edu/mip/) (1982–2012). I also have a side interest in bioinformatics.
+I work in computational complexity theory, particularly on data structure lower bounds via information-theoretic and communication-complexity techniques. At this stage of my career, and as far as my abilities allow, I see my calling as carrying forward the program begun by [Mihai Pătrașcu](https://people.csail.mit.edu/mip/) (1982–2012); I keep a page on [his open problems](/patrascu-open-problems/). I also have a side interest in bioinformatics.
 
 Bio
 ------
