@@ -28,14 +28,14 @@ Thorup lists the problems in the order he considered most significant. Below, ea
 <thead><tr><th>#</th><th>Problem</th><th>Status (Dec 2026)</th></tr></thead>
 <tbody>
 <tr class="st-resolved"><td><a href="#problem-1">1</a></td><td><a href="#problem-1">Deterministic dictionaries</a></td><td><span class="st-badge">✓ Resolved*</span> Answered negatively (Dec 2026 preprint)</td></tr>
-<tr class="st-partial"><td><a href="#problem-2">2</a></td><td><a href="#problem-2">The multiphase problem</a></td><td><span class="st-badge">↗ Partial progress</span> Open; polylogarithmic bounds only</td></tr>
+<tr class="st-early"><td><a href="#problem-2">2</a></td><td><a href="#problem-2">The multiphase problem</a></td><td><span class="st-badge">↗ Early progress</span> Open; polylogarithmic bounds only</td></tr>
 <tr class="st-open"><td><a href="#problem-3">3</a></td><td><a href="#problem-3">Set intersection</a></td><td><span class="st-badge">○ Open</span> No proof or refutation of the conjecture known</td></tr>
-<tr class="st-partial"><td><a href="#problem-4">4</a></td><td><a href="#problem-4">Dynamic 2D range counting</a></td><td><span class="st-badge">↗ Partial progress</span> Open; first super-logarithmic Boolean bound known</td></tr>
+<tr class="st-close"><td><a href="#problem-4">4</a></td><td><a href="#problem-4">Dynamic 2D range counting</a></td><td><span class="st-badge">↗ Substantial progress</span> Open; first super-logarithmic Boolean bound known</td></tr>
 <tr class="st-resolved"><td><a href="#problem-5">5</a></td><td><a href="#problem-5">Succinct dictionaries</a></td><td><span class="st-badge">✓ Largely resolved</span> The Succincter bound has been beaten</td></tr>
 </tbody>
 </table>
 
-<span class="ai-note">✓ resolved &nbsp; ↗ partial progress &nbsp; ○ open. *Pending peer review.</span>
+<span class="ai-note">Green: resolved. Light green: substantial progress. Amber: early progress. Grey: open. *Pending peer review.</span>
 
 ---
 
@@ -131,10 +131,12 @@ Further reading
 .ai-assisted { color: #7a4d00; border-color: #e0b35c; background: #fff6e0; }
 .ai-generated { color: #8a1c1c; border-color: #e08a8a; background: #fdecec; }
 .status-table tr.st-resolved td { background: #eaf6ec; }
-.status-table tr.st-partial td { background: #fff6e0; }
+.status-table tr.st-close td { background: #f3f8e3; }
+.status-table tr.st-early td { background: #fff3e0; }
 .status-table tr.st-open td { background: #f5f5f5; }
 .st-badge { display: inline-block; font-weight: 600; font-size: 0.85em; padding: 0.05em 0.5em; border-radius: 0.6em; border: 1px solid; margin-right: 0.3em; white-space: nowrap; }
 .st-resolved .st-badge { color: #1e6b2e; border-color: #8cc79a; background: #fff; }
-.st-partial .st-badge { color: #7a4d00; border-color: #e0b35c; background: #fff; }
+.st-close .st-badge { color: #4d6a0f; border-color: #b5cf6e; background: #fff; }
+.st-early .st-badge { color: #8a4a00; border-color: #e7a95a; background: #fff; }
 .st-open .st-badge { color: #555; border-color: #bbb; background: #fff; }
 </style>
