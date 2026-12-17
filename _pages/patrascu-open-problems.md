@@ -124,6 +124,7 @@ Further reading
 *Disclosure: several of the recent results on Problem 2 are my own work. Their AI tags follow the AI-methodology sections of the papers.*
 
 <style>
+@import url('https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap');
 .ai-tag { display: inline-block; font-size: 0.75em; line-height: 1.4; padding: 0.05em 0.5em; margin-left: 0.25em; border-radius: 0.6em; border: 1px solid; vertical-align: 0.1em; }
 .ai-note { font-size: 0.85em; color: #666; }
 .ai-none { color: #555; border-color: #bbb; background: #f5f5f5; }
@@ -146,7 +147,7 @@ Further reading
 .page__content h2.problem-h.st-close { border-left-color: #e0c84a; }
 .page__content h2.problem-h.st-early { border-left-color: #e39a4a; }
 .page__content h2.problem-h.st-open { border-left-color: #aaa; }
-.page__content p > strong:first-child { font-variant: small-caps; letter-spacing: 0.03em; color: #333; }
+.page__content p > strong:first-child { font-family: 'Source Serif 4', Georgia, 'Times New Roman', serif; font-weight: 700; font-size: 1.08em; color: #2b4f5c; letter-spacing: 0.01em; }
 .page__content blockquote { font-style: normal; background: #f6f8fb; border-left: 4px solid #52adc8; border-radius: 0 6px 6px 0; padding: 0.8em 1.1em; margin: 1.2em 0; }
 .page__content blockquote p { margin: 0; }
 .page__content li { margin-bottom: 0.45em; }
