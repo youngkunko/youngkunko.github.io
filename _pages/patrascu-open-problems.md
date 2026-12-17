@@ -27,11 +27,11 @@ Thorup lists the problems in the order he considered most significant. Below, ea
 <table class="status-table">
 <thead><tr><th>#</th><th>Problem</th><th>Status (Dec 2026)</th></tr></thead>
 <tbody>
-<tr class="st-resolved"><td><a href="#problem-1">1</a></td><td><a href="#problem-1">Deterministic dictionaries</a></td><td><span class="st-badge">✓ Resolved*</span> <a href="https://arxiv.org/abs/2612.15100">Yingchareonthawornchai–Zuzic 2026</a></td></tr>
-<tr class="st-early"><td><a href="#problem-2">2</a></td><td><a href="#problem-2">The multiphase problem</a></td><td><span class="st-badge">↗ Early progress</span> <a href="https://arxiv.org/abs/1910.13543">Ko–Weinstein 2020</a></td></tr>
-<tr class="st-open"><td><a href="#problem-3">3</a></td><td><a href="#problem-3">Set intersection</a></td><td><span class="st-badge">○ Open</span></td></tr>
-<tr class="st-close"><td><a href="#problem-4">4</a></td><td><a href="#problem-4">Dynamic 2D range counting</a></td><td><span class="st-badge">↗ Some progress</span> <a href="https://arxiv.org/abs/1703.03575">Larsen–Weinstein–Yu 2018</a></td></tr>
-<tr class="st-resolved"><td><a href="#problem-5">5</a></td><td><a href="#problem-5">Succinct dictionaries</a></td><td><span class="st-badge">✓ Resolved</span> <a href="https://arxiv.org/abs/1911.01348">Yu 2020</a>, <a href="https://arxiv.org/abs/2412.10655">Hu et al. 2025</a></td></tr>
+<tr class="st-resolved"><td><a href="#problem-1">1</a></td><td><a href="#problem-1">Deterministic dictionaries</a></td><td><span class="st-badge">✓ Resolved*</span> Answered negatively (Dec 2026 preprint)</td></tr>
+<tr class="st-early"><td><a href="#problem-2">2</a></td><td><a href="#problem-2">The multiphase problem</a></td><td><span class="st-badge">↗ Early progress</span> Open; polylogarithmic bounds only</td></tr>
+<tr class="st-open"><td><a href="#problem-3">3</a></td><td><a href="#problem-3">Set intersection</a></td><td><span class="st-badge">○ Open</span> No proof or refutation of the conjecture known</td></tr>
+<tr class="st-close"><td><a href="#problem-4">4</a></td><td><a href="#problem-4">Dynamic 2D range counting</a></td><td><span class="st-badge">↗ Some progress</span> Open; first super-logarithmic Boolean bound known</td></tr>
+<tr class="st-resolved"><td><a href="#problem-5">5</a></td><td><a href="#problem-5">Succinct dictionaries</a></td><td><span class="st-badge">✓ Resolved</span> The Succincter bound has been beaten</td></tr>
 </tbody>
 </table>
 
