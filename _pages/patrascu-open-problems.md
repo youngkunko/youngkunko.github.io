@@ -63,7 +63,11 @@ Problem 2: The multiphase problem
 
 The *multiphase conjecture* says that for some constants $$\gamma > 1$$ and $$\delta > 0$$, when $$k = \Theta(n^\gamma)$$ we must have $$\tau = \Omega(n^\delta)$$. Pătrașcu showed that this would give polynomial lower bounds for many dynamic problems, such as dynamic reachability in directed graphs and dynamic shortest paths. He also proposed a three-party number-on-forehead communication game as a route to the conjecture.
 
-**Why it matters.** It would be the first polynomial lower bound for a dynamic problem, a barrier that has stood since the 1980s.
+**Why it matters.**
+
+- **A decades-old barrier.** Unconditional lower bounds for dynamic problems in the cell-probe model have been stuck at polylogarithmic. The chronogram technique of Fredman and Saks [STOC 1989] gave $$\Omega(\lg n/\lg\lg n)$$. Pătrașcu and Demaine reached $$\Omega(\lg n)$$ [STOC 2004], and Larsen reached $$\tilde{\Omega}(\lg^2 n)$$ [STOC 2012]. No explicit dynamic problem is known to need $$n^{\Omega(1)}$$ time per operation.
+- **Unconditional hardness for natural problems.** Pătrașcu showed that the multiphase conjecture implies polynomial lower bounds for dynamic reachability, dynamic shortest paths, subgraph connectivity and other problems. Today such bounds are known only under unproven fine-grained hardness conjectures, such as the OMv conjecture [Henzinger, Krinninger, Nanongkai, Saranurak, STOC 2015].
+- **A concrete route.** The problem reduces the question to a clean three-phase task, and to a number-on-forehead communication game. Proving the conjecture, for instance through a strong enough bound for the game, would give the first polynomial bound.
 
 **Status.** <span class="st-early"><span class="st-badge">↗ Early progress</span></span> Open; polylogarithmic bounds only.
 
@@ -82,7 +86,11 @@ Problem 3: Set intersection
 
 > **Conjecture 1** (paraphrased). For large enough constants $$a, b$$, consider such instances with set size $$s = \lg^a n$$. Any data structure with constant query time, space $$O\big(n^2/(u \lg^b n)\big)$$, and no false negatives must, on some instance, answer "yes" wrongly on a constant fraction of all $$\binom{n}{2}$$ queries.
 
-**Why it matters.** Pătrașcu, Roditty and Thorup used this conjecture to show hardness for *distance oracles* in sparse graphs (compact structures that answer approximate distance queries) [FOCS 2012]. Set intersection and set disjointness have since become a standard source of conditional space–time lower bounds. Proving Conjecture 1 unconditionally would also break the so-called *logarithmic barrier* for static data structures: the highest static cell-probe lower bound known for an explicit problem is $$t = \Omega\big(\lg(m/n)/\lg(Sw/n)\big)$$, where $$m$$ is the number of possible queries, $$n$$ the input size in bits, and $$S$$ cells of $$w$$ bits the space [[Larsen, FOCS 2012](https://cs.au.dk/~larsen/papers/poly_eval.pdf); see also [Dvir, Golovnev, Weinstein, STOC 2019](https://arxiv.org/abs/1811.02725)]. With polynomially many queries this is at most $$O(\lg n)$$, hence the name.
+**Why it matters.**
+
+- **Distance oracles.** Pătrașcu, Roditty and Thorup used this conjecture to show hardness for *distance oracles* in sparse graphs, which are compact structures that answer approximate distance queries [FOCS 2012].
+- **Conditional lower bounds.** Set intersection and set disjointness have since become a standard source of conditional space–time lower bounds.
+- **The static logarithmic barrier.** Proving Conjecture 1 unconditionally would break the so-called *logarithmic barrier* for static data structures. The highest static cell-probe lower bound known for an explicit problem is $$t = \Omega\big(\lg(m/n)/\lg(Sw/n)\big)$$, where $$m$$ is the number of possible queries, $$n$$ the input size in bits, and $$S$$ cells of $$w$$ bits the space [[Larsen, FOCS 2012](https://cs.au.dk/~larsen/papers/poly_eval.pdf); see also [Dvir, Golovnev, Weinstein, STOC 2019](https://arxiv.org/abs/1811.02725)]. With polynomially many queries this is at most $$O(\lg n)$$, hence the name.
 
 **Status.** <span class="st-open"><span class="st-badge">○ Open</span></span> No proof or refutation of Conjecture 1 known.
 
