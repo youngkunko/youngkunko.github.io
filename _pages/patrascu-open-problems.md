@@ -84,15 +84,15 @@ Problem 3: Set intersection
 
 **The question.** Preprocess $$n$$ sets $$S_1,\dots,S_n \subseteq [u]$$, each of size about $$s$$ and with each element appearing in about $$ns/u$$ sets. A query asks whether $$S_i$$ and $$S_j$$ intersect. There are two obvious solutions: store the answer to every positive query (for random sets of polylogarithmic size there are about $$n^2/u$$ of them, up to polylog factors), or store just the sets and intersect them at query time. The popular belief is that there is **no smooth trade-off** between these two extremes. Thorup states this as:
 
-> **Conjecture 1** (paraphrased). For large enough constants $$a, b$$, consider such instances with set size $$s = \lg^a n$$. Any data structure with constant query time, space $$O\big(n^2/(u \lg^b n)\big)$$, and no false negatives must, on some instance, answer "yes" wrongly on a constant fraction of all $$\binom{n}{2}$$ queries.
+> **Conjecture** (paraphrased). For large enough constants $$a, b$$, consider such instances with set size $$s = \lg^a n$$. Any data structure with constant query time, space $$O\big(n^2/(u \lg^b n)\big)$$, and no false negatives must, on some instance, answer "yes" wrongly on a constant fraction of all $$\binom{n}{2}$$ queries.
 
 **Why it matters.**
 
 - **Distance oracles.** Pătrașcu, Roditty and Thorup used this conjecture to show hardness for *distance oracles* in sparse graphs, which are compact structures that answer approximate distance queries [FOCS 2012].
 - **Conditional lower bounds.** Set intersection and set disjointness have since become a standard source of conditional space–time lower bounds.
-- **The static logarithmic barrier.** Proving Conjecture 1 unconditionally would break the so-called *logarithmic barrier* for static data structures. The highest static cell-probe lower bound known for an explicit problem is $$t = \Omega\big(\lg(m/n)/\lg(Sw/n)\big)$$, where $$m$$ is the number of possible queries, $$n$$ the input size in bits, and $$S$$ cells of $$w$$ bits the space [[Larsen, FOCS 2012](https://cs.au.dk/~larsen/papers/poly_eval.pdf); see also [Dvir, Golovnev, Weinstein, STOC 2019](https://arxiv.org/abs/1811.02725)]. With polynomially many queries this is at most $$O(\lg n)$$, hence the name.
+- **The static logarithmic barrier.** Proving the conjecture unconditionally would break the so-called *logarithmic barrier* for static data structures. The highest static cell-probe lower bound known for an explicit problem is $$t = \Omega\big(\lg(m/n)/\lg(Sw/n)\big)$$, where $$m$$ is the number of possible queries, $$n$$ the input size in bits, and $$S$$ cells of $$w$$ bits the space [[Larsen, FOCS 2012](https://cs.au.dk/~larsen/papers/poly_eval.pdf); see also [Dvir, Golovnev, Weinstein, STOC 2019](https://arxiv.org/abs/1811.02725)]. With polynomially many queries this is at most $$O(\lg n)$$, hence the name.
 
-**Status.** <span class="st-open"><span class="st-badge">○ Open</span></span> No proof or refutation of Conjecture 1 known.
+**Status.** <span class="st-open"><span class="st-badge">○ Open</span></span> No proof or refutation of the conjecture known.
 
 - Related: Goldstein, Kopelowitz, Lewenstein, Porat, [*Conditional Lower Bounds for Space/Time Tradeoffs*](https://arxiv.org/abs/1706.05847), WADS 2017.
 
