@@ -74,7 +74,7 @@ The *multiphase conjecture* says that for some constants $$\gamma > 1$$ and $$\d
 - Brody, Larsen, [*Adapt or Die*](https://arxiv.org/abs/1208.2846), Theory of Computing 2015. Non-adaptive structures.
 - Ko, Weinstein, [*An Adaptive Step Toward the Multiphase Conjecture*](https://arxiv.org/abs/1910.13543), FOCS 2020. $$\tilde{\Omega}(\sqrt{n})$$ for layered adaptivity.
 - Ko, [*An Ω((log n/log log n)²) Cell-Probe Lower Bound for Dynamic Boolean Data Structures*](https://arxiv.org/abs/2603.25914), FOCS 2026. <span class="ai-tag ai-0">AI 0 · No AI</span>
-- Ko, [*Unconditional Boolean Dynamic Lower Bounds from Disjointness*](https://arxiv.org/abs/2610.10904), arXiv 2026. <span class="ai-tag ai-2" title="Claude helped with one technical lemma; ChatGPT helped find further applications.">AI 2 · Some lemma ideas</span>
+- Ko, [*Unconditional Boolean Dynamic Lower Bounds from Disjointness*](https://arxiv.org/abs/2610.10904), arXiv 2026. <span class="ai-tag ai-1" title="Claude worked out one lemma, a simple extension of a known result, as directed by the author; ChatGPT helped find further applications.">AI 1 · Limited assistance</span>
 - Ko, [*Amortized Cell-Probe Lower Bounds for Dynamic Boolean Problems*](https://arxiv.org/abs/2611.11508), arXiv 2026. <span class="ai-tag ai-5" title="Results and proofs developed by ChatGPT; checked by AI audits.">AI 5 · AI-written paper</span>
 
 
