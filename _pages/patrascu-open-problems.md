@@ -108,6 +108,7 @@ Problem 4: Dynamic 2D range counting
 **Status.** <span class="st-close"><span class="st-badge">↗ Some progress</span></span> Open; first super-logarithmic Boolean bound known.
 
 - Larsen, Weinstein, Yu, [*Crossing the Logarithmic Barrier for Dynamic Boolean Data Structure Lower Bounds*](https://arxiv.org/abs/1703.03575), STOC 2018; SICOMP special issue 2020. $$\tilde{\Omega}(\lg^{1.5} n)$$ for 2D range parity.
+- The exponent $$1.5$$ has since been improved to $$5/3$$, giving $$\tilde{\Omega}(\lg^{5/3} n)$$ for 2D range parity; the improvement was obtained by AI in one shot (manuscript in preparation). <span class="ai-tag ai-4" title="Improvement obtained by AI in one shot.">AI 4 · AI solution</span>
 
 
 Problem 5: Succinct dictionaries
