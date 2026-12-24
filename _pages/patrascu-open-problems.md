@@ -30,7 +30,7 @@ Thorup lists the problems in the order he considered most significant. Below, ea
 <tr class="st-resolved"><td><a href="#problem-1">1</a></td><td><a href="#problem-1">Deterministic dictionaries</a></td><td><span class="st-badge">✓ Resolved*</span> Answered negatively (Dec 2026 preprints)</td></tr>
 <tr class="st-early"><td><a href="#problem-2">2</a></td><td><a href="#problem-2">The multiphase problem</a></td><td><span class="st-badge">↗ Early progress</span> Open; polylogarithmic bounds only</td></tr>
 <tr class="st-open"><td><a href="#problem-3">3</a></td><td><a href="#problem-3">Set intersection</a></td><td><span class="st-badge">○ Open</span> No proof or refutation of the conjecture known</td></tr>
-<tr class="st-resolved"><td><a href="#problem-4">4</a></td><td><a href="#problem-4">Dynamic 2D range counting</a></td><td><span class="st-badge">✓ Resolved*</span> Tight bound for zero-error data structures (Dec 2026 preprint)</td></tr>
+<tr class="st-resolved"><td><a href="#problem-4">4</a></td><td><a href="#problem-4">Dynamic 2D range counting</a></td><td><span class="st-badge">✓ Resolved*</span> Tight bound for zero error (Dec 2026 preprint)</td></tr>
 <tr class="st-resolved"><td><a href="#problem-5">5</a></td><td><a href="#problem-5">Succinct dictionaries</a></td><td><span class="st-badge">✓ Resolved</span> The Succincter bound has been beaten</td></tr>
 </tbody>
 </table>
