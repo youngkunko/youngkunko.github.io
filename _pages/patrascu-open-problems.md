@@ -20,7 +20,7 @@ author_profile: true
 
 <span class="ai-note">Green: resolved. Amber: early progress. Grey: open. *Pending peer review.</span>
 
-*Last updated: December 2026. This page is kept for educational and public engagement purposes. Corrections and pointers to new results are very welcome.*
+*Last updated: December 24, 2026. This page is kept for educational and public engagement purposes. Corrections and pointers to new results are very welcome.*
 
 Who was Mihai Pătrașcu?
 ------
