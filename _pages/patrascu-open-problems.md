@@ -13,14 +13,14 @@ author_profile: true
 <tr class="st-resolved"><td><a href="#problem-1">1</a></td><td><a href="#problem-1">Deterministic dictionaries</a></td><td><span class="st-badge">✓ Resolved*</span> Answered negatively (Dec 2026 preprints)</td></tr>
 <tr class="st-early"><td><a href="#problem-2">2</a></td><td><a href="#problem-2">The multiphase problem</a></td><td><span class="st-badge">↗ Early progress</span> Open; polylogarithmic bounds only</td></tr>
 <tr class="st-open"><td><a href="#problem-3">3</a></td><td><a href="#problem-3">Set intersection</a></td><td><span class="st-badge">○ Open</span> No proof or refutation of the conjecture known</td></tr>
-<tr class="st-resolved"><td><a href="#problem-4">4</a></td><td><a href="#problem-4">Dynamic 2D range counting</a></td><td><span class="st-badge">✓ Resolved*</span> Tight bound for zero error (Dec 2026 preprint)</td></tr>
+<tr class="st-resolved"><td><a href="#problem-4">4</a></td><td><a href="#problem-4">Dynamic 2D range counting</a></td><td><span class="st-badge">✓ Resolved*</span> Tight bound proved (Dec 2026 preprint)</td></tr>
 <tr class="st-resolved"><td><a href="#problem-5">5</a></td><td><a href="#problem-5">Succinct dictionaries</a></td><td><span class="st-badge">✓ Resolved</span> The Succincter bound has been beaten</td></tr>
 </tbody>
 </table>
 
 <span class="ai-note">Green: resolved. Amber: early progress. Grey: open. *Pending peer review.</span>
 
-*Last updated: December 24, 2026. This page is kept for educational and public engagement purposes. Corrections and pointers to new results are very welcome.*
+*Last updated: December 25, 2026. This page is kept for educational and public engagement purposes. Corrections and pointers to new results are very welcome.*
 
 Who was Mihai Pătrașcu?
 ------
@@ -102,13 +102,16 @@ Problem 3: Set intersection
 - **Conditional lower bounds.** Set intersection and set disjointness have since become a standard source of conditional space–time lower bounds.
 - **The static logarithmic barrier.** Proving the conjecture unconditionally would break the so-called *logarithmic barrier* for static data structures. The highest static cell-probe lower bound known for an explicit problem is $$t = \Omega\big(\lg(m/n)/\lg(Sw/n)\big)$$, where $$m$$ is the number of possible queries, $$n$$ the input size in bits, and $$S$$ cells of $$w$$ bits the space [[Larsen, FOCS 2012](https://cs.au.dk/~larsen/papers/poly_eval.pdf); see also [Dvir, Golovnev, Weinstein, STOC 2019](https://arxiv.org/abs/1811.02725)]. With polynomially many queries this is at most $$O(\lg n)$$, hence the name.
 
-**Why it seems hard.** Proving the conjecture means beating the logarithmic barrier above. Once the space is polynomially larger than the input, the best known static bounds are only constant, so current techniques cannot rule out every constant query time. For an exposition, see Dvir, Golovnev, Weinstein [[STOC 2019](https://arxiv.org/abs/1811.02725)] and the references therein. They and Viola [[Theory of Computing 2019](https://theoryofcomputing.org/articles/v015a018)] also show that strong enough static bounds would imply circuit lower bounds or rigid matrices, but those theorems do not seem to apply here. They need far stronger query-time bounds than this conjecture gives (it only rules out constant time, and reading both sets already takes just polylogarithmic time), giving some hope to the conjecture.
+**Why it seems hard.** Proving the conjecture means beating the logarithmic barrier above: once the space is polynomially larger than the input, the best known static bounds are only constant (for an exposition, see Dvir, Golovnev, Weinstein [[STOC 2019](https://arxiv.org/abs/1811.02725)] and the references therein). They and Viola [[Theory of Computing 2019](https://theoryofcomputing.org/articles/v015a018)] show that strong enough static bounds would imply circuit lower bounds or rigid matrices, but those theorems seem to need far stronger query-time bounds than this conjecture gives, giving some hope to the conjecture.
+
+A December 2026 note by Claude ([Anthropic](https://github.com/anthropics/crypto-notes/tree/main/notes/000145-arbitrary-gates-superlinear-bound)), not yet peer-reviewed, beats the barrier in a *systematic succinct bit-probe* regime, where it is only a constant: with the input stored as is plus $$\varepsilon n$$ extra bits, sorting needs $$(\lg n)^c$$ bit probes for a tiny $$c > 0$$. This does not carry over to the conjecture, which allows superlinear space.
 
 **Status.** <span class="st-open"><span class="st-badge">○ Open</span></span> No proof or refutation of the conjecture known.
 
 | Paper | Result | Venue | Lean | AI |
 |---|---|---|---|---|
 | Goldstein, Kopelowitz, Lewenstein, Porat, [*Conditional Lower Bounds for Space/Time Tradeoffs*](https://arxiv.org/abs/1706.05847) | Related: conditional space–time lower bounds | WADS 2017 | <span class="na">–</span> | <span class="na">–</span> |
+| Claude (Anthropic), [*A Superlinear Lower Bound for Circuits with Arbitrary Gates*](https://github.com/anthropics/crypto-notes/tree/main/notes/000145-arbitrary-gates-superlinear-bound) | Related: beats the logarithmic barrier in a systematic succinct bit-probe regime, with $$(\lg n)^{c}$$ probes for sorting | GitHub 2026 | Yes | <span class="ai-tag ai-5" title="The note is credited to Claude; its main theorems are proved in Lean 4, according to the note.">AI 5</span> |
 {: .paper-table}
 
 
@@ -120,14 +123,14 @@ Problem 4: Dynamic 2D range counting
 
 **Why it matters.** Larsen proved $$\tilde{\Omega}(\lg^2 n)$$ for range counting when points carry $$O(\lg n)$$-bit weights [STOC 2012], the strongest dynamic lower bound known. His technique relies on large answers, which carry more information than a single bit. Boolean (yes/no) problems seemed stuck at $$\Omega(\lg n)$$.
 
-**Status.** <span class="st-resolved"><span class="st-badge">✓ Resolved\*</span></span> The conjectured bound holds, and is tight, for data structures that never err (preprint, not yet peer-reviewed).
+**Status.** <span class="st-resolved"><span class="st-badge">✓ Resolved\*</span></span> The conjectured bound holds and is tight, even for randomized data structures with bounded error (not yet peer-reviewed).
 
 | Paper | Result | Venue | Lean | AI |
 |---|---|---|---|---|
 | Larsen, Weinstein, Yu, [*Crossing the Logarithmic Barrier for Dynamic Boolean Data Structure Lower Bounds*](https://arxiv.org/abs/1703.03575) | $$\tilde{\Omega}(\lg^{1.5} n)$$ | STOC 2018; SICOMP special issue 2020 | <span class="na">–</span> | <span class="na">–</span> |
 | AI-generated in one shot, [*Lean code and note*](https://github.com/youngkunko/AI-Generated-Proofs/tree/main/range-parity-lean) | $$\tilde{\Omega}(\lg^{5/3} n)$$; the asymptotic form is read off from finite bounds on paper | GitHub 2026 | Yes (finite bounds) | <span class="ai-tag ai-5" title="Generated by AI in one shot and checked in Lean 4; no human has read the write-up.">AI 5</span> |
 | Ko, [*A Tight Superlogarithmic Cell-Probe Bound for a Dynamic Boolean Problem*](https://arxiv.org/abs/2612.38361) | Tight $$\Theta\big((\lg n/\lg\lg n)^2\big)$$ for a different Boolean problem | arXiv 2026 | Yes | <span class="ai-tag ai-3" title="The author resolved two of the three main obstacles; AI models resolved the third and found applications and an amortized extension.">AI 3</span> |
-| <span class="sol-badge">✓ Solution\*</span> Ko, [*A Tight Cell-Probe Lower Bound for Dynamic 2D Range Parity*](https://arxiv.org/abs/2612.39761) | Tight $$\Omega\big((\lg n/\lg\lg n)^2\big)$$ for zero error; bounded error remains open | arXiv 2026 | Yes | <span class="ai-tag ai-4" title="Between levels 3 and 4: ChatGPT generated the proofs under sustained and substantive intellectual direction from the author.">AI 3–4</span> |
+| <span class="sol-badge">✓ Solution\*</span> Ko, [*A Tight Cell-Probe Lower Bound for Dynamic 2D Range Parity*](https://arxiv.org/abs/2612.39761) | Tight $$\Omega\big((\lg n/\lg\lg n)^2\big)$$, even with bounded error (that case is in the [Lean proof](https://github.com/youngkunko/dynamic-range-parity-lean)) | arXiv 2026 | Yes | <span class="ai-tag ai-4" title="Between levels 3 and 4: ChatGPT generated the proofs under sustained and substantive intellectual direction from the author.">AI 3–4</span> |
 {: .paper-table}
 
 
