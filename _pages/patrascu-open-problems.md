@@ -5,7 +5,22 @@ excerpt: "The five open problems from Mikkel Thorup's obituary of Mihai Pătraș
 author_profile: true
 ---
 
-*Last updated: December 2026. This page is kept for educational and public engagement purposes. Corrections and pointers to new results are very welcome.*
+**Status at a glance**
+
+<table class="status-table">
+<thead><tr><th>#</th><th>Problem</th><th>Status (Dec 2026)</th></tr></thead>
+<tbody>
+<tr class="st-resolved"><td><a href="#problem-1">1</a></td><td><a href="#problem-1">Deterministic dictionaries</a></td><td><span class="st-badge">✓ Resolved*</span> Answered negatively (Dec 2026 preprints)</td></tr>
+<tr class="st-early"><td><a href="#problem-2">2</a></td><td><a href="#problem-2">The multiphase problem</a></td><td><span class="st-badge">↗ Early progress</span> Open; polylogarithmic bounds only</td></tr>
+<tr class="st-open"><td><a href="#problem-3">3</a></td><td><a href="#problem-3">Set intersection</a></td><td><span class="st-badge">○ Open</span> No proof or refutation of the conjecture known</td></tr>
+<tr class="st-resolved"><td><a href="#problem-4">4</a></td><td><a href="#problem-4">Dynamic 2D range counting</a></td><td><span class="st-badge">✓ Resolved*</span> Tight bound for zero error (Dec 2026 preprint)</td></tr>
+<tr class="st-resolved"><td><a href="#problem-5">5</a></td><td><a href="#problem-5">Succinct dictionaries</a></td><td><span class="st-badge">✓ Resolved</span> The Succincter bound has been beaten</td></tr>
+</tbody>
+</table>
+
+<span class="ai-note">Green: resolved. Amber: early progress. Grey: open. *Pending peer review.</span>
+
+*Last updated: December 24, 2026. This page is kept for educational and public engagement purposes. Corrections and pointers to new results are very welcome.*
 
 Who was Mihai Pătrașcu?
 ------
@@ -22,20 +37,6 @@ Thorup lists the problems in the order he considered most significant. Below, ea
 
 **AI contributions.** Each recent result below is scored on [Bruno Loff's scale for STOC 2027 submissions](https://brunoloff.github.io/assets/stoc2027-report.html), based on what its own paper discloses: <span class="ai-tag ai-0">AI 0 · No AI</span> <span class="ai-tag ai-1">AI 1 · Limited assistance</span> <span class="ai-tag ai-2">AI 2 · Some lemma ideas</span> <span class="ai-tag ai-3">AI 3 · Main ideas</span> <span class="ai-tag ai-4">AI 4 · AI solution</span> <span class="ai-tag ai-5">AI 5 · AI-written paper</span>. Results from before 2022 predate AI research assistants and carry no score. A paper with no AI statement (checked December 2026) scores 0. Hover over a tag for details.
 
-**Status at a glance**
-
-<table class="status-table">
-<thead><tr><th>#</th><th>Problem</th><th>Status (Dec 2026)</th></tr></thead>
-<tbody>
-<tr class="st-resolved"><td><a href="#problem-1">1</a></td><td><a href="#problem-1">Deterministic dictionaries</a></td><td><span class="st-badge">✓ Resolved*</span> Answered negatively (Dec 2026 preprints)</td></tr>
-<tr class="st-early"><td><a href="#problem-2">2</a></td><td><a href="#problem-2">The multiphase problem</a></td><td><span class="st-badge">↗ Early progress</span> Open; polylogarithmic bounds only</td></tr>
-<tr class="st-open"><td><a href="#problem-3">3</a></td><td><a href="#problem-3">Set intersection</a></td><td><span class="st-badge">○ Open</span> No proof or refutation of the conjecture known</td></tr>
-<tr class="st-resolved"><td><a href="#problem-4">4</a></td><td><a href="#problem-4">Dynamic 2D range counting</a></td><td><span class="st-badge">✓ Resolved*</span> Tight bound for zero error (Dec 2026 preprint)</td></tr>
-<tr class="st-resolved"><td><a href="#problem-5">5</a></td><td><a href="#problem-5">Succinct dictionaries</a></td><td><span class="st-badge">✓ Resolved</span> The Succincter bound has been beaten</td></tr>
-</tbody>
-</table>
-
-<span class="ai-note">Green: resolved. Amber: early progress. Grey: open. *Pending peer review.</span>
 
 
 Problem 1: Deterministic dictionaries
