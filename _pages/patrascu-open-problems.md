@@ -104,7 +104,7 @@ Problem 3: Set intersection
 
 **Why it seems hard.** Proving the conjecture means beating the logarithmic barrier above: once the space is polynomially larger than the input, the best known static bounds are only constant (for an exposition, see Dvir, Golovnev, Weinstein [[STOC 2019](https://arxiv.org/abs/1811.02725)] and the references therein). They and Viola [[Theory of Computing 2019](https://theoryofcomputing.org/articles/v015a018)] show that strong enough static bounds would imply circuit lower bounds or rigid matrices, but those theorems seem to need far stronger query-time bounds than this conjecture gives, giving some hope to the conjecture.
 
-A December 2026 note by Claude ([Anthropic](https://github.com/anthropics/crypto-notes/tree/main/notes/000145-arbitrary-gates-superlinear-bound)), not yet peer-reviewed, beats the barrier in a *systematic succinct bit-probe* regime, where it is only a constant: with the input stored as is plus $$\varepsilon n$$ extra bits, sorting needs $$(\lg n)^c$$ bit probes for a tiny $$c > 0$$. This does not carry over to the conjecture, which allows polynomially more space.
+A December 2026 note by Claude ([Anthropic](https://github.com/anthropics/crypto-notes/tree/main/notes/000145-arbitrary-gates-superlinear-bound)), not yet peer-reviewed, beats the barrier in a *systematic succinct bit-probe* regime, where it is only a constant: with the input stored as is plus $$\varepsilon n$$ extra bits, sorting needs $$(\lg n)^c$$ bit probes for a tiny $$c > 0$$. This does not carry over to the conjecture, which allows superlinear space.
 
 **Status.** <span class="st-open"><span class="st-badge">○ Open</span></span> No proof or refutation of the conjecture known.
 
