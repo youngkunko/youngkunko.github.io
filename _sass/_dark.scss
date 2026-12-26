@@ -1,0 +1,276 @@
+/* ==========================================================================
+   DARK MODE
+   ========================================================================== */
+
+/*
+   Follows the visitor's system setting. Print always uses the light colors.
+   ========================================================================== */
+
+$dark-background            : #16191d;
+$dark-surface               : #1f2429;
+$dark-surface-high          : #2a3037;
+$dark-border                : #363d45;
+$dark-text                  : #d0d5da;
+$dark-text-strong           : #eef1f3;
+$dark-text-muted            : #a0a8b0;
+$dark-link                  : #6cc0d9;
+$dark-link-hover            : #9ad6e7;
+$dark-link-visited          : #8fb9c9;
+
+@media screen and (prefers-color-scheme: dark) {
+  html:root {
+    color-scheme: dark;
+    background-color: $dark-background;
+
+    body {
+      color: $dark-text;
+      background-color: $dark-background;
+    }
+
+    /* text and links */
+
+    h1, h2, h3, h4, h5, h6 {
+      color: $dark-text-strong;
+    }
+
+    a {
+      color: $dark-link;
+
+      &:visited {
+        color: $dark-link-visited;
+      }
+
+      &:hover,
+      &:active {
+        color: $dark-link-hover;
+      }
+    }
+
+    h1, h2, h3, h4, h5, h6, .page__footer, .author__urls, .nav__list {
+      a {
+        color: inherit;
+      }
+    }
+
+    .page__meta,
+    .page__meta a,
+    .page__footer,
+    .page__footer-copyright,
+    .page__footer-follow,
+    .archive__subtitle,
+    .footnote,
+    .footnotes,
+    a.reversefootnote,
+    small {
+      color: $dark-text-muted;
+    }
+
+    abbr[title] {
+      border-bottom-color: $dark-text;
+    }
+
+    /* lines */
+
+    hr,
+    h1, h2, h3, h4, h5, h6,
+    .masthead,
+    .page__content h2,
+    .page__meta,
+    .page__share,
+    .page__comments,
+    .page__related,
+    .page__related-title,
+    .page__footer,
+    .archive__subtitle,
+    .archive__item,
+    .nav__sub-title,
+    .author__avatar img,
+    .page__content + .pagination,
+    .page__meta + .pagination,
+    .page__share + .pagination,
+    .page__comments + .pagination {
+      border-color: $dark-border;
+    }
+
+    /* masthead */
+
+    .greedy-nav {
+      background: $dark-background;
+
+      a {
+        color: $dark-text-muted;
+
+        &:hover {
+          color: $dark-text-strong;
+        }
+      }
+
+      button {
+        background-color: $dark-surface-high;
+      }
+
+      .visible-links a:before {
+        background: $dark-text-muted;
+      }
+
+      .hidden-links a:hover {
+        background: $dark-surface-high;
+      }
+    }
+
+    /* drop-down menus */
+
+    .greedy-nav .hidden-links,
+    .author__urls {
+      background: $dark-surface;
+      border-color: $dark-border;
+
+      li {
+        border-color: $dark-border;
+      }
+
+      &:before {
+        border-color: $dark-border transparent;
+      }
+
+      &:after {
+        border-color: $dark-surface transparent;
+      }
+    }
+
+    @include breakpoint($large) {
+      .author__urls {
+        background: transparent;
+      }
+    }
+
+    /* sidebar icons: several brand colors are too dark to see here */
+
+    .social-icons {
+      .fa,
+      .fab,
+      .fas,
+      .far,
+      .ai {
+        color: $dark-text;
+      }
+    }
+
+    /* boxes */
+
+    .page__footer,
+    .page__related,
+    .toc,
+    .modal,
+    .well {
+      background-color: $dark-surface;
+    }
+
+    .toc,
+    .modal,
+    .modal__actions,
+    .well,
+    .toc__menu a {
+      border-color: $dark-border;
+    }
+
+    .toc__menu a {
+      color: $dark-text-muted;
+
+      &:hover {
+        color: $dark-text-strong;
+        background: $dark-surface-high;
+      }
+    }
+
+    .show-modal:before {
+      background-color: rgba($dark-background, 0.85);
+    }
+
+    .pagination li a,
+    .pagination--pager,
+    .page__taxonomy-item {
+      color: $dark-text-muted;
+      border-color: $dark-border;
+
+      &:hover {
+        color: $dark-link-hover;
+      }
+    }
+
+    .pagination li a.current {
+      color: #fff;
+    }
+
+    .btn--inverse {
+      color: $dark-text !important;
+      background-color: $dark-surface;
+      border-color: $dark-border !important;
+
+      &:hover {
+        background-color: $dark-surface-high;
+      }
+    }
+
+    @each $name, $color in (notice, $primary-color), (notice--info, $info-color), (notice--warning, $warning-color), (notice--success, $success-color), (notice--danger, $danger-color) {
+      .#{$name} {
+        background-color: mix($color, $dark-background, 15%);
+
+        a {
+          color: mix(#fff, $color, 30%);
+        }
+      }
+    }
+
+    /* tables */
+
+    table,
+    th,
+    td {
+      border-color: $dark-border;
+    }
+
+    thead {
+      background-color: $dark-surface-high;
+    }
+
+    /* code */
+
+    code,
+    tt,
+    kbd,
+    samp,
+    pre,
+    .highlight,
+    div.highlighter-rouge {
+      background-color: $dark-surface;
+      border-color: $dark-border;
+    }
+
+    .highlight {
+      color: $dark-text;
+
+      .err, .g, .l, .n, .p, .ge, .go, .gp, .gs, .gt, .ld,
+      .na, .nl, .nn, .nx, .py, .sd, .sh, .w {
+        color: $dark-text;
+      }
+    }
+
+    /* forms */
+
+    form,
+    fieldset,
+    label,
+    legend {
+      color: $dark-text;
+    }
+
+    input,
+    select,
+    textarea {
+      color: $dark-text;
+      background-color: $dark-surface;
+      border-color: $dark-border;
+    }
+  }
+}
