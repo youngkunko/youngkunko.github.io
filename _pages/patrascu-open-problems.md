@@ -226,4 +226,29 @@ Further reading
   .paper-table tr:has(.sol-badge) { background: #f2faf3; box-shadow: inset 4px 0 0 #5bb26f; }
   .paper-table tr:has(.sol-badge) td, .paper-table tr:has(.sol-badge) td:first-child { background: none; box-shadow: none; }
 }
+/* dark mode */
+@media screen {
+  html[data-theme="dark"] .ai-note { color: #a0a8b0; }
+  html[data-theme="dark"] .ai-tag { color: #d0d5da; }
+  html[data-theme="dark"] .page__content p > strong:first-child { color: #9cc7d6; }
+  html[data-theme="dark"] .page__content blockquote { background: #1f2429; }
+  html[data-theme="dark"] .status-table, html[data-theme="dark"] .paper-table { border-color: #363d45; }
+  html[data-theme="dark"] .status-table th, html[data-theme="dark"] .paper-table th { background: #1f2429; border-color: #363d45; }
+  html[data-theme="dark"] .status-table td, html[data-theme="dark"] .paper-table td { border-top-color: #363d45; }
+  html[data-theme="dark"] .status-table tr.st-resolved td, html[data-theme="dark"] .paper-table tr:has(.sol-badge) td { background: #1a2a20; }
+  html[data-theme="dark"] .status-table tr.st-close td { background: #2b2816; }
+  html[data-theme="dark"] .status-table tr.st-early td { background: #2f2418; }
+  html[data-theme="dark"] .status-table tr.st-open td { background: #1f2429; }
+  html[data-theme="dark"] .st-badge, html[data-theme="dark"] .sol-badge { background: #16191d; }
+  html[data-theme="dark"] .st-resolved .st-badge, html[data-theme="dark"] .sol-badge { color: #8fd6a0; border-color: #3f7a4e; }
+  html[data-theme="dark"] .st-close .st-badge { color: #e6d272; border-color: #7d6f2a; }
+  html[data-theme="dark"] .st-early .st-badge { color: #f0b36c; border-color: #8a5d2c; }
+  html[data-theme="dark"] .st-open .st-badge { color: #b8bfc6; border-color: #59626b; }
+}
+@media screen and (max-width: 600px) {
+  html[data-theme="dark"] .paper-table tr { border-top-color: #363d45; }
+  html[data-theme="dark"] .paper-table td:nth-child(n+3) { color: #a0a8b0; }
+  html[data-theme="dark"] .paper-table tr:has(.sol-badge) { background: #1a2a20; }
+  html[data-theme="dark"] .paper-table tr:has(.sol-badge) td { background: none; }
+}
 </style>
