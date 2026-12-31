@@ -10,7 +10,7 @@ author_profile: true
 <table class="status-table">
 <thead><tr><th>#</th><th>Problem</th><th>Status (Dec 2026)</th></tr></thead>
 <tbody>
-<tr class="st-resolved"><td><a href="#problem-1">1</a></td><td><a href="#problem-1">Deterministic dictionaries</a></td><td><span class="st-badge">✓ Resolved*</span> Answered negatively (Dec 2026 preprints)</td></tr>
+<tr class="st-resolved"><td><a href="#problem-1">1</a></td><td><a href="#problem-1">Deterministic dictionaries</a></td><td><span class="st-badge">✓ Resolved*</span> Constant time ruled out. Tight doubly logarithmic bound (preprints).</td></tr>
 <tr class="st-early"><td><a href="#problem-2">2</a></td><td><a href="#problem-2">The multiphase problem</a></td><td><span class="st-badge">↗ Early progress</span> Open; polylogarithmic bounds only</td></tr>
 <tr class="st-open"><td><a href="#problem-3">3</a></td><td><a href="#problem-3">Set intersection</a></td><td><span class="st-badge">○ Open</span> No proof or refutation of the conjecture known</td></tr>
 <tr class="st-resolved"><td><a href="#problem-4">4</a></td><td><a href="#problem-4">Dynamic 2D range counting</a></td><td><span class="st-badge">✓ Resolved*</span> Tight bound proved (Dec 2026 preprint)</td></tr>
@@ -20,7 +20,7 @@ author_profile: true
 
 <span class="ai-note">Green: resolved. Amber: early progress. Grey: open. *Pending peer review.</span>
 
-*Last updated: December 25, 2026. This page is kept for educational and public engagement purposes. Corrections and pointers to new results are very welcome.*
+*Last updated: December 31, 2026. This page is kept for educational and public engagement purposes. Corrections and pointers to new results are very welcome.*
 
 Who was Mihai Pătrașcu?
 ------
@@ -35,7 +35,7 @@ Thorup lists the problems in the order he considered most significant. Below, ea
 
 **A few terms.** A *dictionary* stores a set of keys and answers "is $$x$$ in the set?". A *dynamic* data structure supports updates (insertions, deletions) as well as queries. Lower bounds are usually proved in the *cell-probe model*, where we count only how many memory cells a data structure reads or writes, and computation is free. This makes the lower bounds very robust: they hold for any algorithm on a real computer. $$\lg$$ denotes $$\log_2$$, and $$\tilde{\Omega}$$ hides $$\lg\lg n$$ factors.
 
-**AI contributions.** Each recent result below is scored on [Bruno Loff's scale for STOC 2027 submissions](https://brunoloff.github.io/assets/stoc2027-report.html), based on what its own paper discloses: <span class="ai-tag ai-0">AI 0 · No AI</span> <span class="ai-tag ai-1">AI 1 · Limited assistance</span> <span class="ai-tag ai-2">AI 2 · Some lemma ideas</span> <span class="ai-tag ai-3">AI 3 · Main ideas</span> <span class="ai-tag ai-4">AI 4 · AI solution</span> <span class="ai-tag ai-5">AI 5 · AI-written paper</span>. Results from before 2022 predate AI research assistants and carry no score. A paper with no AI statement (checked December 2026) scores 0. Hover over a tag for details.
+**AI contributions.** Where the disclosure permits, recent results are scored on [Bruno Loff's scale for STOC 2027 submissions](https://brunoloff.github.io/assets/stoc2027-report.html), based on what its own paper discloses: <span class="ai-tag ai-0">AI 0 · No AI</span> <span class="ai-tag ai-1">AI 1 · Limited assistance</span> <span class="ai-tag ai-2">AI 2 · Some lemma ideas</span> <span class="ai-tag ai-3">AI 3 · Main ideas</span> <span class="ai-tag ai-4">AI 4 · AI solution</span> <span class="ai-tag ai-5">AI 5 · AI-written paper</span>. Results from before 2022 predate AI research assistants and carry no score. A paper with no AI statement (checked December 2026) scores 0. Hover over a tag for details.
 
 
 
@@ -47,12 +47,13 @@ Problem 1: Deterministic dictionaries
 
 **Why it matters.** With randomization (hashing), linear space and constant expected time per operation have been possible since the 1950s [Dumey 1956]. Static deterministic dictionaries with constant lookup time also exist [Fredman, Komlós, Szemerédi 1984]. But for the *dynamic* deterministic case, the best known bounds were not constant: constant lookup time with $$O(n^\varepsilon)$$ update time [Hagerup, Miltersen, Pagh 2001], or $$O\big(\sqrt{\lg n/\lg\lg n}\big)$$ time for both, improving to $$O\big((\lg\lg n)^2/\lg\lg\lg n\big)$$ when the keys come from a universe of size polynomial in $$n$$ [Andersson, Thorup 2007]. The question asks whether randomness is truly necessary for one of the most basic tasks in computing.
 
-**Status.** <span class="st-resolved"><span class="st-badge">✓ Resolved\*</span></span> Answered negatively (preprints, not yet peer-reviewed).
+**Status.** <span class="st-resolved"><span class="st-badge">✓ Resolved\*</span></span> Yingchareonthawornchai and Zuzic ruled out constant time. For a universe of $$n^2$$ keys and $$\Theta(\lg n)$$-bit words, Hu et al. proved an amortized lower bound of $$\Omega(\lg\lg n)$$ in linear space. Liu's preprint removes the $$o(1)$$ from the exponent in Hu et al.'s upper bound. This gives a matching $$O(\lg\lg n)$$ worst-case bound for lookups, insertions and deletions.
 
 | Paper | Result | Venue | Lean | AI |
 |---|---|---|---|---|
 | <span class="sol-badge">✓ Solution\*</span> Yingchareonthawornchai, Zuzic, [*Constant-Time Dynamic Dictionaries Need Randomness*](https://arxiv.org/abs/2612.15100) | $$\Omega(\lg\lg\lg n)$$ amortized time per operation | arXiv 2026 | Yes | <span class="ai-tag ai-4" title="Proofs and Lean code generated by an automated proof-search system.">AI 4</span> |
-| Hu, J. Kuszmaul, W. Kuszmaul, Liang, [*Nearly Tight Bounds for Deterministic Dynamic Dictionaries*](https://arxiv.org/abs/2612.29784) | Claims a nearly tight $$(\lg\lg n)^{1+o(1)}$$, with an $$\Omega(\lg\lg n)$$ lower bound | arXiv 2026 | No | <span class="ai-tag ai-4" title="Proofs and constructions developed using GPT with substantial guidance from the authors; the text is part human, part AI.">AI 4</span> |
+| Hu, J. Kuszmaul, W. Kuszmaul, Liang, [*Nearly Tight Bounds for Deterministic Dynamic Dictionaries*](https://arxiv.org/abs/2612.29784) | $$(\lg\lg n)^{1+o(1)}$$ worst-case upper bound and $$\Omega(\lg\lg n)$$ amortized lower bound | arXiv 2026 | No | <span class="ai-tag ai-4" title="Proofs and constructions developed using GPT with substantial guidance from the authors; the text is part human, part AI.">AI 4</span> |
+| Liu, [*Optimal Time-Space Tradeoffs for Dynamic Dictionaries and the Limits of Randomization*](https://arxiv.org/abs/2612.49104) | $$O(\lg\lg n)$$ worst-case probes per operation with one extra bit per key at full capacity ([Theorem 1](https://arxiv.org/pdf/2612.49104#page=12)) | arXiv 2026 | None reported | <span class="ai-tag" title="Liu reports using OpenAI Codex to explore constructions and lower bounds, develop and check proofs, and draft the paper. Nonstop Prover also assisted.">AI disclosed</span> |
 {: .paper-table}
 
 
