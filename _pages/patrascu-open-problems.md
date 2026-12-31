@@ -114,7 +114,7 @@ A December 2026 note by Claude ([Anthropic](https://github.com/anthropics/crypto
 | Paper | Result | Venue | Lean | AI |
 |---|---|---|---|---|
 | Goldstein, Kopelowitz, Lewenstein, Porat, [*Conditional Lower Bounds for Space/Time Tradeoffs*](https://arxiv.org/abs/1706.05847) | Related: conditional space–time lower bounds; states the strong form | WADS 2017 | <span class="na">–</span> | <span class="na">–</span> |
-| Smith, [*Refuting the Strong SetIntersection Conjecture*](https://arxiv.org/abs/2612.48857) | Refutes the strong form: query time $$O(N^{14/99}+p)$$ with $$O(N^{183/99})$$ space | arXiv 2026 | Yes | <span class="ai-tag ai-4" title="Estimate. The paper says generative AI (Astra 6.3 and Gemini 4 Carbon) contributed to the ideas, arguments, formalization and writing, without saying how much.">AI 4</span> |
+| Smith, [*Refuting the Strong SetIntersection Conjecture*](https://arxiv.org/abs/2612.48857) | Refutes the strong form: query time $$O(N^{14/99}+p)$$ with $$O(N^{183/99})$$ space | arXiv 2026 | Yes | <span class="ai-tag ai-5" title="Editorial estimate, near 5. The paper says generative AI (Astra 6.3 and Gemini 4 Carbon) contributed to the ideas, arguments, formalization and writing, without saying how much.">AI 5</span> |
 | Claude (Anthropic), [*A Superlinear Lower Bound for Circuits with Arbitrary Gates*](https://github.com/anthropics/crypto-notes/tree/main/notes/000145-arbitrary-gates-superlinear-bound) | Related: beats the logarithmic barrier in a systematic succinct bit-probe regime, with $$(\lg n)^{c}$$ probes for sorting | GitHub 2026 | Yes | <span class="ai-tag ai-5" title="The note is credited to Claude; its main theorems are proved in Lean 4, according to the note.">AI 5</span> |
 {: .paper-table}
 
