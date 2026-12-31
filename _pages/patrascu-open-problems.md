@@ -12,7 +12,7 @@ author_profile: true
 <tbody>
 <tr class="st-resolved"><td><a href="#problem-1">1</a></td><td><a href="#problem-1">Deterministic dictionaries</a></td><td><span class="st-badge">✓ Resolved*</span> Constant time ruled out. Tight doubly logarithmic bound (preprints).</td></tr>
 <tr class="st-early"><td><a href="#problem-2">2</a></td><td><a href="#problem-2">The multiphase problem</a></td><td><span class="st-badge">↗ Early progress</span> Open; polylogarithmic bounds only</td></tr>
-<tr class="st-open"><td><a href="#problem-3">3</a></td><td><a href="#problem-3">Set intersection</a></td><td><span class="st-badge">○ Open</span> No proof or refutation of the conjecture known</td></tr>
+<tr class="st-open"><td><a href="#problem-3">3</a></td><td><a href="#problem-3">Set intersection</a></td><td><span class="st-badge">○ Open</span> Only a strong form refuted (Dec 2026 preprint)</td></tr>
 <tr class="st-resolved"><td><a href="#problem-4">4</a></td><td><a href="#problem-4">Dynamic 2D range counting</a></td><td><span class="st-badge">✓ Resolved*</span> Tight bound proved (Dec 2026 preprint)</td></tr>
 <tr class="st-resolved"><td><a href="#problem-5">5</a></td><td><a href="#problem-5">Succinct dictionaries</a></td><td><span class="st-badge">✓ Resolved</span> The Succincter bound has been beaten</td></tr>
 </tbody>
@@ -107,11 +107,14 @@ Problem 3: Set intersection
 
 A December 2026 note by Claude ([Anthropic](https://github.com/anthropics/crypto-notes/tree/main/notes/000145-arbitrary-gates-superlinear-bound)), not yet peer-reviewed, beats the barrier in a *systematic succinct bit-probe* regime, where it is only a constant: with the input stored as is plus $$\varepsilon n$$ extra bits, sorting needs $$(\lg n)^c$$ bit probes for a tiny $$c > 0$$. This does not carry over to the conjecture, which allows superlinear space.
 
-**Status.** <span class="st-open"><span class="st-badge">○ Open</span></span> No proof or refutation of the conjecture known.
+**The strong form is false.** Goldstein, Kopelowitz, Lewenstein and Porat [[WADS 2017](https://arxiv.org/abs/1706.05847)] conjectured a full trade-off: for sets of total size $$N$$, reporting an intersection of size $$p$$ in time $$O(T+p)$$ needs $$\tilde{\Omega}(N^2/T)$$ space. In December 2026, Smith [[arXiv](https://arxiv.org/abs/2612.48857)] refuted this *Strong SetIntersection Conjecture*, saving a polynomial factor in space for every $$T = N^\tau$$ with $$0 < \tau < 1$$. The query time relies on a matrix multiplication algorithm from another preprint [[Uznański](https://github.com/izulin/thinmatmul)], and neither paper is peer-reviewed yet. The conjecture above survives, because it is about constant query time on sets of polylogarithmic size.
+
+**Status.** <span class="st-open"><span class="st-badge">○ Open</span></span> A strong form was refuted (preprint, not yet peer-reviewed). The conjecture above is still open.
 
 | Paper | Result | Venue | Lean | AI |
 |---|---|---|---|---|
-| Goldstein, Kopelowitz, Lewenstein, Porat, [*Conditional Lower Bounds for Space/Time Tradeoffs*](https://arxiv.org/abs/1706.05847) | Related: conditional space–time lower bounds | WADS 2017 | <span class="na">–</span> | <span class="na">–</span> |
+| Goldstein, Kopelowitz, Lewenstein, Porat, [*Conditional Lower Bounds for Space/Time Tradeoffs*](https://arxiv.org/abs/1706.05847) | Related: conditional space–time lower bounds; states the strong form | WADS 2017 | <span class="na">–</span> | <span class="na">–</span> |
+| Smith, [*Refuting the Strong SetIntersection Conjecture*](https://arxiv.org/abs/2612.48857) | Refutes the strong form: query time $$O(N^{14/99}+p)$$ with $$O(N^{183/99})$$ space | arXiv 2026 | Yes | <span class="ai-tag ai-5" title="Editorial estimate; the paper does not say how much AI did. “Generative AI contributed to the development of the ideas, arguments, formalization, and writing of this manuscript.” The paper credits Astra 6.3 and Gemini 4 Carbon.">AI 4–5</span> |
 | Claude (Anthropic), [*A Superlinear Lower Bound for Circuits with Arbitrary Gates*](https://github.com/anthropics/crypto-notes/tree/main/notes/000145-arbitrary-gates-superlinear-bound) | Related: beats the logarithmic barrier in a systematic succinct bit-probe regime, with $$(\lg n)^{c}$$ probes for sorting | GitHub 2026 | Yes | <span class="ai-tag ai-5" title="The note is credited to Claude; its main theorems are proved in Lean 4, according to the note.">AI 5</span> |
 {: .paper-table}
 
